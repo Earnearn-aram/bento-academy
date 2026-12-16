@@ -41,3 +41,7 @@ make help
 ```
 
 How to add a lesson or a whole new course: coming in the final README. In short, it only takes new files under `courses/`, with no app code changes.
+
+## License
+
+MIT, covering the app and the course content. See [LICENSE](LICENSE).
